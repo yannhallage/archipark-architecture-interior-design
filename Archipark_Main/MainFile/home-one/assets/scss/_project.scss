@@ -1,0 +1,86 @@
+.archs-portfolio-section {
+	padding-bottom: 105px;
+}
+.archs-portfolio-slider {
+	float: left;
+	max-width: 1045px;
+	.archs-portfolio-slider-innerbox {
+		padding-bottom: 130px;
+	}
+}
+.archs-portfolio-text-wrapper {
+	.archs-portfolio-text {
+		right: 0;
+		opacity: 0;
+		bottom: -25px;
+		padding: 50px;
+		max-width: 670px;
+		position: absolute;
+		font-family: $heading;
+		background-color: #fff;
+		transition: 500ms all;
+		transition-delay: .4s;
+		.archs-port-cat {
+			font-size: 18px;
+			font-weight: 700;
+			color: $base-color;
+		}
+		h3 {
+			color: #000000;
+			font-size: 30px;
+			font-weight: 700;
+			padding: 5px 0px 20px;
+
+		}
+		.archs-view-more-btn {
+			font-weight: 700;
+			position: relative;
+			display: inline-block;
+			&:after {
+				left: 0;
+				bottom: 0;
+				height: 2px;
+				width: 100%;
+				content: '';
+				width: 100%;
+				position: absolute;
+				background-color: $base-color;
+			}
+		}
+	}
+}
+.archs-portfolio-text-title {
+	float: left;
+	max-width: 370px;
+	margin-left: 130px;
+}
+.archs-portfolio-slider {
+	.owl-nav {
+		top: 45%;
+		right: -25%;
+		position: absolute;
+		.owl-prev,
+		.owl-next {
+			font-size: 22px;
+			margin-right: 40px;
+			position: relative;
+			display: inline-block;
+		}
+		.owl-prev {
+			&:before {
+				top: 0;
+				right: -25px;
+				content: '/';
+				position: absolute;
+			}
+		}
+	}
+	.owl-item.active {
+		.archs-portfolio-text-wrapper {
+			.archs-portfolio-text {
+				opacity: 1;
+				bottom: -45px;
+			}
+		}
+	}
+}

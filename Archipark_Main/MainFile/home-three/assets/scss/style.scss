@@ -1,0 +1,68 @@
+/*----------------------------------------------------
+@File: Default Styles
+@Author:  themexriver
+@URL: https://themexriver.com/
+
+This file contains the styling for the actual theme, this
+is the file you need to edit to change the look of the
+theme.
+---------------------------------------------------- */
+/*=====================================================================
+@Template Name: ArchiPress -- Architecture HTML5 Template
+@Author: themexriver
+
+CSS Table of content:-
+
+1. Global Area 
+2. Header Area
+
+=====================================================================*/
+
+/*(2)- Mixin */
+@import "responsive"; 
+
+@import "template";
+
+/*(1)- global area*/
+/*----------------------------------------------------*/
+@import "predefine";
+@import "variable";
+
+/*---------------------------------------------------- */
+
+/*(2)- About Area */
+@import "about"; 
+
+/*(2)- Service Area */ 
+@import "service";
+
+/*(2)- Testimonial Area */
+@import "testimonial"; 
+
+/*(2)- Blog Area */ 
+@import "blog";
+
+/*(3)- Portfolio */ 
+@import "portfolio";
+
+/*(4)- Video */ 
+@import "video";
+
+/*(5)- Brand Slider */ 
+@import "brand-slider";
+
+/*(6)- Feature Section */ 
+@import "feature";
+
+/*(7)- Header  */ 
+@import "header";
+
+/*(8)- Mobile Menu */ 
+@import "mobile-menu";
+
+/*(9)- Mobile Menu */ 
+@import "footer";
+
+
+
+

@@ -1,0 +1,100 @@
+//Portfolio 
+.arc6-portfolio-section {
+    padding-top: 300px;
+    padding-bottom: 210px;
+    @include medium-screen {
+        padding-bottom: 110px;
+    }
+    .arc6-portfolio-right {
+        height: 100%;
+        position: relative; 
+        a.arc6-pf-btn {
+            position: absolute; 
+            right: 0; 
+            bottom: 6px; 
+            color: $body-color; 
+            text-transform: uppercase; 
+            font-family: $heading-font; 
+            font-weight: 500;
+            transition: 0.5s; 
+            display: inline-block;
+            @include small-screen {
+                position: relative; 
+                margin-top: 60px;
+            }
+            &:hover {
+                color: $primary-color;
+                &::after {
+                    width: 0; 
+                    right: 0; 
+                    left: auto;
+                }
+            }
+            &::after {
+                content: '';
+                width: 100%; 
+                height: 2px; 
+                background-color: $primary-color; 
+                position: absolute; 
+                bottom: -6px; 
+                left: 0; 
+                transition: 0.5s;
+            }
+        }
+    }
+}
+.arc6-portfolio-style-1 {
+    margin-top: 150px;
+    width: 60%;
+    .arc6-title-part {
+        margin-top: 15px;
+        span {
+            font-size: 16px;
+            letter-spacing: initial;
+        }
+    }
+}
+.arc6-portfolio-style-2 {
+    margin-top: 80px;
+    width: 70%;
+    position: relative;
+    @include small-screen {
+        margin-top: 60px; 
+        margin-bottom: 60px;
+    }
+    .arc6-title-part {
+        position: absolute;
+        width: 325px; 
+        right: -60px;
+        bottom: 60px;
+        span {
+            font-size: 16px;
+            letter-spacing: initial;
+        }
+    }
+}
+.arc6-portfolio-style-3 {
+    position: relative; 
+    margin-bottom: 150px;
+    @include small-screen {
+        margin-bottom: 60px;
+    }
+    .arc6-title-part {
+        position: absolute; 
+        bottom: 60px; 
+        left: -60px;
+        width: 325px; 
+        @include small-screen {
+            left: 20px;
+        }
+        span {
+            font-size: 16px; 
+            letter-spacing: initial;
+        }
+    }
+}
+.arc6-end-pf {
+    @include small-screen {
+        margin-top: 0;
+    }
+}

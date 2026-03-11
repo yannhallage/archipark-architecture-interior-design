@@ -1,0 +1,109 @@
+//About Section
+.arc6-about {
+    background-color: #ffffff;
+    padding: 120px 0;
+    @include small-screen {
+        padding: 80px 0;
+    }
+    .arc6-left-content {
+        position: relative; 
+        .arc6-triangle-object {
+            position: absolute; 
+            top: 30%; 
+            left: 45%; 
+            width: 200px;
+            @include portrait-phone {
+                top: 25%; 
+                left: 40%;
+            }
+        }
+    }
+    .arc6-right-content {
+        padding-left: 60px;
+        @include medium-screen {
+            margin-top: 60px;
+            padding-left: initial;
+        }
+        .arc6-title-part {
+            p {
+                margin-bottom: 40px;
+            }
+        }
+        .title {
+            margin-bottom: 30px;
+            p {
+                margin-bottom: 30px;
+            }
+        }
+        .headline {
+            h4 {
+                margin-bottom: 20px;
+            }
+        }
+        .arc6-bottom-left {
+            h4 {
+                margin-bottom: 20px;
+            }
+        }
+        .arc6-bottom-right {
+            h4 {
+                margin-bottom: 20px;
+            }
+        }
+        .readmore-btn {
+            margin-top: 40px;
+            a {
+                color: #ffffff;
+            }
+        }
+        
+    }
+}
+.arc6-subtitle {
+    span {
+        color: $primary-color; 
+        text-transform: uppercase;
+        font-family: $heading-font;
+        font-weight: 500; 
+        letter-spacing: 0.3em;
+    }
+}
+
+.arc6-skill-wrapper {
+	.skill-progress-bar {
+        margin-top: 20px;
+		.skill-set-percent {
+			margin-bottom: 25px;
+			h4 {
+				color: #000000;
+				font-size: 18px;
+				font-weight: 500;
+                margin-bottom: 15px;
+			}
+			.progress {
+				height: 3px;
+				border-radius: 0;
+				position: relative;
+				overflow: visible;
+				background-color: $secondary-color;
+				span {
+					right: 0;
+					top: -30px;
+					font-weight: 500;
+					position: absolute;
+					font-family: $heading-font;
+                    color: #000000;
+				}
+			}
+			.progress-bar {
+				width: 0;
+				top: -4px;
+				float: left;
+				height: 4px;
+				position: relative;
+				transition:  1s all ease-in-out;
+				background-color:  $primary-color;
+			}
+		}
+	}
+}

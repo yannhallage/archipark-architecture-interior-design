@@ -1,0 +1,149 @@
+//Testimonial Area 
+.arc6-testimonial-section {
+    padding-bottom: 110px;
+    padding-top: 110px;
+    @include small-screen {
+        padding-bottom: 80px;
+    }
+    .arc6-test-left {
+        @include medium-screen {
+            margin-bottom: 60px;
+        }
+    }
+    .arc6-test-slider {
+        .owl-dots {
+            text-align: left;
+            margin-top: 40px;
+            @include small-screen {
+                text-align: center;
+            }
+        }
+        .owl-dot {
+            margin: 5px;
+            border-radius: 50%;
+            width: 15px;
+            height: 15px;
+            text-align: center;
+            position: relative;
+            display: inline-block;
+            &:first-child {
+                margin-left: 0;
+            }
+            span {
+                margin: 0;
+                width: 6px; 
+                height: 6px;
+                border-radius: 50%;
+                background-color: #ddd;
+                display: inline-block;
+                position: absolute; 
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+            }
+        }
+        .owl-dots {
+            .active {
+                border: 1px solid $primary-color;
+                span {
+                    background-color: $secondary-color;
+                }
+            }
+        }
+    }
+}
+.arc6-service-list {
+    display: flex;
+    align-items: center;
+    @include portrait-phone {
+        display: block; 
+        text-align: center;
+    }
+    .icon-container {
+        width: 20%;
+        @include medium-screen {
+            width: 15%;
+        }
+        @include small-screen {
+            width: auto;
+            margin-right: 30px;
+        }
+        i {
+            font-size: 60px;
+            color: $primary-color;
+            &::before {
+                font-size: 60px;
+                line-height: 2;
+            }
+        }
+    }
+    .arc6-countdown {
+        width: 30%;
+        @include medium-screen {
+            width: 21%;
+        }
+        @include small-screen {
+            width: auto;
+            margin-right: 30px;
+        }
+        @include portrait-phone {
+            margin-top: -40px;
+        }
+        span {
+            font-size: 72px;
+            font-family: $heading-font; 
+            font-weight: 500;
+            color: $secondary-color;
+            display: inline-block;
+        }
+    }
+    .arc6-headline {
+        width: 47%;
+        @include small-screen {
+            width: auto;
+        }
+    }
+}
+.arc6-tst-single-item {
+    background-color: #fff; 
+    padding: 60px; 
+    padding-top: 100px;
+    border: 1px solid #d7deed;
+    @include portrait-phone {
+        padding: 30px;
+        padding-top: 60px;
+    } 
+    .arc6-test-top {
+        margin-bottom: 30px;
+        span {
+            color: $primary-color; 
+            text-transform: uppercase;
+            font-family: $heading-font;
+            font-weight: 500; 
+            letter-spacing: 0.3em;
+        }
+
+    }
+    .arc6-test-txt {
+        font-size: 18px;
+        margin-bottom: 30px;
+    }
+    .arc6-test-bottom {
+        display: flex; 
+        align-items: center;
+        justify-content: space-between;
+        .arc6-designation {
+            display: flex;
+            align-items: center;
+            img {
+                margin-right: 30px;
+                width: 60px;
+            }
+        }
+    }
+    .arc6-quote {
+       img {
+           width: 50px;
+       } 
+    }
+}

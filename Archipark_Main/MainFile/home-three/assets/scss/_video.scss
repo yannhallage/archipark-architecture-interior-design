@@ -1,0 +1,58 @@
+//Video Section 
+.arc6-video-section {
+    background-repeat: no-repeat; 
+    background-size: cover; 
+    background-position: center;
+    overflow: visible;
+    .arc6-video-overlay {
+        padding: 110px 0; 
+        background-color: rgba(0,0,0,0.4);
+    }
+}
+.arc6-video-left {
+    color: #fff;
+    span {
+        color: #fff; 
+        font-size: 16px;
+    }
+}
+.arc6-video-right {
+    position: relative; 
+    @include small-screen {
+        margin-top: 60px;
+    }
+    img {
+        margin-top: -200px;
+        @include medium-screen {
+            margin-top: 0;
+        }
+    }
+    .arc6-play-btn {
+        position: absolute; 
+        right: 20px; 
+        bottom: 40px;
+        background-color: $secondary-color;
+        color: #fff;
+        z-index: 100;
+        width: 70px; 
+        height: 70px; 
+        border-radius: 50%;
+        display: block;
+        line-height: 70px;
+        text-align: center;
+        transition: 0.3s;
+        animation: 2.5s ripple-animation infinite;
+        &:hover {
+            transform: translateY(-10px);
+        }
+    }
+    .arc6-headline {
+        margin-top: 20px;
+        color: #fff; 
+        span {
+            text-transform: uppercase; 
+            font-family: $heading-font; 
+            
+        }
+    }
+}

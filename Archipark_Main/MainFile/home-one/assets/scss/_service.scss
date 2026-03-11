@@ -1,0 +1,101 @@
+.archs-service-section {
+	overflow: visible;
+	&:before,
+	&:after {
+		right: 0;
+		top: -225px;
+		content: '';
+		width: 375px;
+		height: 345px;
+		position: absolute;
+		background-color: $base-color;
+	}
+	&:after {
+		left: 0;
+		top: auto;
+		right: auto;
+		width: 190px;
+		height: 190px;
+		bottom: -50px;
+	}
+}
+.archs-service-content {
+	padding-top: 65px;
+}
+.archs-service-innerblock {
+	.archs-service-icon {
+		right: 10px;
+		width: 60px;
+		bottom: 40px;
+		height: 60px;
+		line-height: 60px;
+		position: absolute;
+		background-color: #323232;
+		transition: 500ms all;
+	}
+	.archs-service-text {
+		top: -30px;
+		float: right;
+		max-width: 340px;
+		position: relative;
+		background-color: #fff;
+		padding: 40px 10px 40px 40px;
+		h3 {
+			color: #000000;
+			font-size: 24px;
+			font-weight: 700;
+			padding-bottom: 18px;
+		}
+		p {
+			padding-bottom: 25px;
+		}
+		.archs-service-arrow {
+			font-size: 24px;
+			&:hover {
+				color: $base-color;
+			}
+		}
+	}
+	&:hover {
+		.archs-service-icon {
+			background-color: $base-color;
+		}
+	}
+}
+.archs-skill-wrapper {
+	.skill-progress-bar {
+		padding-top: 40px;
+		.skill-set-percent {
+			margin-bottom: 25px;
+			h4 {
+				color: #000000;
+				font-size: 18px;
+				font-weight: 700;
+				padding-bottom: 16px;
+			}
+			.progress {
+				height: 5px;
+				border-radius: 0;
+				position: relative;
+				overflow: visible;
+				background-color: #c6c6c6;
+				span {
+					right: 0;
+					top: -30px;
+					font-weight: 700;
+					position: absolute;
+					font-family: $heading;
+				}
+			}
+			.progress-bar {
+				width: 0;
+				top: -5px;
+				float: left;
+				height: 3px;
+				position: relative;
+				transition:  1s all ease-in-out;
+				background-color:  $base-color;
+			}
+		}
+	}
+}

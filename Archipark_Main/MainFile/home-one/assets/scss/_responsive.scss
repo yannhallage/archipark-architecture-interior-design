@@ -1,0 +1,195 @@
+@media screen and (max-width: 1440px) {  
+	.archs-portfolio-slider {
+		max-width: 840px;
+	}
+	.archs-portfolio-text-title {
+		margin-left: 80px;
+	}
+	.archs-portfolio-slider .owl-nav {
+		top: 50%;
+	}
+}
+@media screen and (max-width: 1280px) {  
+	.archs-portfolio-slider {
+		max-width: 750px;
+	}
+	.archs-service-section:before {
+		width: 220px;
+	}
+	.archs-service-section:after {
+		width: 130px;
+		height: 95px;
+	}
+}
+@media screen and (max-width: 1199px) {  
+	.archs-portfolio-slider {
+		max-width: 100%;
+	}
+	.archs-portfolio-slider .owl-nav {
+		position: static;
+		margin-top: 20px;
+		text-align: center;
+	}
+	.archs-portfolio-text-title {
+		margin-left: 15px;
+	}
+}
+@media screen and (max-width: 1024px) {  
+	.header-style-five {
+		.site-logo {
+			width: 130px;
+			padding-top: 10px;
+		}
+	}
+	.f-cta-inner {
+		margin-bottom: 20px;
+	}
+
+}
+@media screen and (max-width: 991px) { 
+	.archs-about-text-wrapper {
+		margin: 0 auto;
+		margin-bottom: 50px;
+	}
+	.archs-skill-testimonial-section .archs-testimonial-bg {
+		display: none;
+	}
+	.archs-testimonial-wrapper {
+		padding: 100px 50px;
+		background-color: #323232;
+	}
+	.archs-blog-innerbox {
+		margin: 0 auto;
+		max-width: 370px;
+		margin-bottom: 30px;
+	}
+	.archs-footer-widget .archs-footer-menu-widget {
+		padding-left: 0;
+	}
+	.archs-footer-widget {
+		margin-bottom: 40px;
+	}
+	.header-style-five .main-navigation-area {
+		display: none;
+	}
+	.header-style-five .header-cta-btn {
+		margin-right: 50px;
+	}
+	.header-style-five .header-cta-btn {
+		width: 115px;
+	}
+	.str-mobile_menu_button {
+		display: block !important;
+	}
+	.archs-footer-logo {
+		text-align: center;
+		margin-bottom: 30px;
+	}
+	.archs-newslatter-content .archs-newslatter-form {
+		padding-left: 0;
+	}
+	.archs-service-innerblock {
+		margin: 0 auto;
+		max-width: 370px;
+	}
+	.archs-portfolio-slider {
+		float: none;
+	}
+	.archs-footer-copyright-menu {
+		margin-top: 15px;
+		float: none;
+		li {
+			margin-left: 0;
+			margin-right: 10px;
+		}
+	}
+}
+@media screen and (max-width: 800px) { 
+	.archs-service-section:before,
+	.archs-service-section:after {
+		display: none;
+	}
+	.archs-portfolio-text-title {
+		float: none;
+		max-width: 100%;
+		margin-top: 30px;
+		padding: 0px 15px;
+	}
+}
+@media screen and (max-width: 420px) { 
+	.archs-section-title h2 {
+		font-size: 30px;
+	}
+	.archs-section-title span {
+		font-size: 18px;
+	}
+	.archs-about-section {
+		padding: 50px 0px 35px;
+	}
+	.archs-exp-wrap h2 {
+		font-size: 50px;
+	}
+	.archs-exp-wrap h3 {
+		font-size: 16px;
+	}
+	.archs-portfolio-text-wrapper .archs-portfolio-text h3 {
+		font-size: 18px;
+		margin-bottom: 0;
+	}
+	.archs-portfolio-text-wrapper .archs-portfolio-text .archs-port-cat {
+		font-size: 16px;
+	}
+	.archs-portfolio-text-wrapper .archs-portfolio-text {
+		padding: 35px 35px 50px;
+	}
+	.archs-portfolio-section {
+		padding-bottom: 60px;
+	}
+	.archs-service-content {
+		padding-top: 35px;
+	}
+	.archs-skill-testimonial-section {
+		padding-top: 50px;
+	}
+	.archs-testimonial-slider-item p {
+		font-size: 18px;
+	}
+	.archs-testimonial-wrapper {
+		padding: 55px 30px;
+	}
+	.archs-testimonial-author h3 {
+		font-size: 16px;
+	}
+	.archs-partner-section {
+		padding: 20px 0px 30px;
+	}
+	.archs-newslatter-content {
+		padding: 40px 30px 40px;
+	}
+	.archs-newslatter-content .archs-newslatter-form {
+		margin-top: 30px;
+	}
+	.archs-newslatter-content .archs-newslatter-form button {
+		width: 100px;
+	}
+	.archs-blog-section {
+		padding: 50px 0px;
+	}
+	.archs-blog-content {
+		padding-top: 30px;
+	}
+	.archs-footer-top-wrapper {
+		padding: 50px 0px 30px;
+	}
+	.archs-footer-copyright-menu {
+		margin-top: 15px;
+		float: none;
+		li {
+			margin-left: 0;
+			margin-right: 10px;
+		}
+	}
+	.f-cta-inner .f-cta-text a {
+		font-size: 16px;
+	}
+}

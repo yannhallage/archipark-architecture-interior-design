@@ -1,0 +1,16 @@
+
+//Brand Slider 
+.arc6-brand-slider {
+    padding: 60px 0;
+    background-color: $secondary-color;
+
+}
+.arc6-brand-list {
+    .owl-stage {
+        display: flex; 
+        align-items: center;
+    }
+    img {
+        width: 100px;
+    }
+}
